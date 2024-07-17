@@ -79,35 +79,35 @@
 
 </details>
 
-<strong id="administration-on-aging">Administration on Aging</strong>
+<strong>Administration on Aging</strong><a id="administration-on-aging"></a>
 
 * [Eldercare.gov Locator API](https://eldercare.gov/Eldercare.NET/Public/Site_Utilities/API_Reg/API_Registration.aspx)
 
-<strong id="agency-for-healthcare-research-and-quality">Agency for Healthcare Research and Quality</strong>
+<strong>Agency for Healthcare Research and Quality</strong><a id="agency-for-healthcare-research-and-quality"></a>
 
 * [Clinical Decision Support API](https://ushik.ahrq.gov/help/CDS/api?system=cds)
 * [Electronic Preventive Services Selector (ePSS) API](https://epss.ahrq.gov/PDA/epssjson.jsp)
 * [Quality Reporting Programs API](https://ushik.ahrq.gov/help/MeaningfulUse/api?system=mu)
 
-<strong id="agricultural-marketing-service">Agricultural Marketing Service</strong>
+<strong>Agricultural Marketing Service</strong><a id="agricultural-marketing-service"></a>
 
 * [Farmers Market Directory API](https://search.ams.usda.gov/farmersmarkets/v1/svcdesc.html)
 * [Organic INTEGRITY Database API](https://organic.ams.usda.gov/integrity/Developer/APIHelp.aspx)
 
-<strong id="arlington-national-cemetary">Arlington National Cemetary</strong>
+<strong>Arlington National Cemetary</strong><a id="arlington-national-cemetary"></a>
 
 * [Burial Record Web Services](https://www.arlingtoncemetery.mil/Developer/BRPSM.aspx)
 * [Public Mapping Web Services](https://www.arlingtoncemetery.mil/Developer/Default.aspx)
 
-<strong id="bureau-of-economic-analysis">Bureau of Economic Analysis</strong>
+<strong>Bureau of Economic Analysis</strong><a id="bureau-of-economic-analysis"></a>
 
 * [Data API](https://www.bea.gov/API/)
 
-<strong id="bureau-of-labor-statistics">Bureau of Labor Statistics</strong>
+<strong>Bureau of Labor Statistics</strong><a id="bureau-of-labor-statistics"></a>
 
 * [Public Data API](https://www.bls.gov/developers/)
 
-<strong id="census-bureau">Census Bureau</strong>
+<strong>Census Bureau</strong><a id="census-bureau"></a>
 
 * [American Community Survey 1-Year Data (2011-2016)](https://www.census.gov/data/developers/data-sets/acs-1year.html)
 * [American Community Survey Migration Flows (2009-2015)](https://www.census.gov/data/developers/data-sets/acs-migration-flows.html)
@@ -134,13 +134,13 @@
 * [https://www.census.gov/data/developers/data-sets/acs-3year.html](https://www.census.gov/data/developers/data-sets/acs-3year.html)
 * [https://www.census.gov/data/developers/data-sets/acs-5year.html](https://www.census.gov/data/developers/data-sets/acs-5year.html)
 
-<strong id="centers-for-disease-control">Centers for Disease Control</strong>
+<strong>Centers for Disease Control</strong><a id="centers-for-disease-control"></a>
 
 * [Content API](https://tools.cdc.gov/syndication/api.aspx)
 * [Public Health Infomation Network Vocabulary Access and Distribution System API](https://phinvads.cdc.gov/vads/developersGuide.action)
 * [Wonder Data](https://wonder.cdc.gov/wonder/help/WONDER-API.html)
 
-<strong id="centers-for-medicare-and-medicaid-services">Centers for Medicare and Medicaid Services</strong>
+<strong>Centers for Medicare and Medicaid Services</strong><a id="centers-for-medicare-and-medicaid-services"></a>
 
 * [CMS Innovation Center Data And Reports](https://data.cms.gov/developers/docs/cms-innovation-center-data-and-reports)
 * [CMS Innovation Center Model Awardees](https://data.cms.gov/developers/docs/cms-innovation-center-model-awardees)
@@ -158,21 +158,21 @@
 * [Savings Calculator](https://data.cms.gov/developers/docs/savings-calculator)
 * [Spending Breakdown by Claim API](https://data.medicare.gov/developers/docs/spending-breakdown-by-claim)
 
-<strong id="consumer-financial-protection-bureau">Consumer Financial Protection Bureau</strong>
+<strong>Consumer Financial Protection Bureau</strong><a id="consumer-financial-protection-bureau"></a>
 
 * [Consumer Complaint Database](https://cfpb.github.io/api/ccdb/)
 * [Home Mortgage Disclosure Act API](https://cfpb.github.io/api/hmda/)
 
-<strong id="consumer-product-safety-commission">Consumer Product Safety Commission</strong>
+<strong>Consumer Product Safety Commission</strong><a id="consumer-product-safety-commission"></a>
 
 * [Recalls API](https://www.cpsc.gov/en/Recalls/CPSC-Recalls-Application-Program-Interface-API-Information/)
 * [SaferProducts.gov API](https://www.saferproducts.gov/faq-developers.aspx)
 
-<strong id="department-of-commerce">Department of Commerce</strong>
+<strong>Department of Commerce</strong><a id="department-of-commerce"></a>
 
 * [Content API](https://www.commerce.gov/page/api-documentation-commercegov)
 
-<strong id="department-of-defense">Department of Defense</strong>
+<strong>Department of Defense</strong><a id="department-of-defense"></a>
 
 * [ADL Experience API](https://www.adlnet.gov/tla/experience-api)
 * [Clause Logic Service](https://www.acq.osd.mil/dpap/pdi/eb/clause_logic_service.html)
@@ -180,7 +180,7 @@
 * [IUID Registry API](https://www.acq.osd.mil/dpap/pdi/uid/data_submission_information.html)
 * [Product Service Code (PSC) Tool API](https://psctool.us/apidocs)
 
-<strong id="department-of-health-and-human-services">Department of Health and Human Services</strong>
+<strong>Department of Health and Human Services</strong><a id="department-of-health-and-human-services"></a>
 
 * [Applicant Web Services](https://www.grants.gov/web/grants/s2s/applicant/web-services.html)
 * [Content Syndication API](https://syndication.hhs.gov/storefront/apiDoc)
@@ -190,11 +190,11 @@
 * [Healthcare Finder API](https://finder.healthcare.gov/services)
 * [Healthcare.gov Content API](https://www.healthcare.gov/developers/)
 
-<strong id="department-of-homeland-security">Department of Homeland Security</strong>
+<strong>Department of Homeland Security</strong><a id="department-of-homeland-security"></a>
 
 * [National Terrorism Advisory System](https://www.dhs.gov/ntas-api-documentation)
 
-<strong id="department-of-housing-and-urban-development">Department of Housing and Urban Development</strong>
+<strong>Department of Housing and Urban Development</strong><a id="department-of-housing-and-urban-development"></a>
 
 * [ArcGIS Services](https://egis.hud.gov/ArcGIS/rest/services)
 * [Housing Counseling Information](https://data.hud.gov/housing_counseling.html)
@@ -202,16 +202,16 @@
 * [Location Affordability Index](https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/LocationAffordabilityIndexData/FeatureServer)
 * [Section 3 Housing Lookup](https://data.hud.gov/section3.html)
 
-<strong id="department-of-labor">Department of Labor</strong>
+<strong>Department of Labor</strong><a id="department-of-labor"></a>
 
 * [Developer.DOL.gov APIs](https://developer.dol.gov)
 
-<strong id="department-of-state">Department of State</strong>
+<strong>Department of State</strong><a id="department-of-state"></a>
 
 * [OPDS Catalog of Foreign Relations of the United States API](https://history.state.gov/developer/catalog)
 * [Select State.gov Data API](https://www.state.gov/api/v1/docs/)
 
-<strong id="department-of-veterans-affairs">Department of Veterans Affairs</strong>
+<strong>Department of Veterans Affairs</strong><a id="department-of-veterans-affairs"></a>
 
 * [Digits-2-Digits Technical Resources](https://www.innovation.va.gov/program-d2d.html)
 * [Posttraumatic Stress Disorder Programs API](https://www.va.gov/webservices/PTSD/documentation/PTSD.cfm)
@@ -219,7 +219,7 @@
 * [Resources API](https://www.nrd.gov/home/api/resources)
 * [Veterans Job Bank Search API](https://www.nrd.gov/home/api/veterans_job_search)
 
-<strong id="economic-research-service">Economic Research Service</strong>
+<strong>Economic Research Service</strong><a id="economic-research-service"></a>
 
 * [ARMS API](https://www.ers.usda.gov/developer/data-apis.aspx#.U7Q-No1dVGU)
 * [Charts of Note API](https://www.ers.usda.gov/developer/data-apis.aspx#.U7Q-No1dVGU)
@@ -227,7 +227,7 @@
 * [Food Dollar API](https://www.ers.usda.gov/developer/data-apis.aspx#.U7Q-No1dVGU)
 * [GeoSpatial APIs](https://www.ers.usda.gov/developer/geospatial-apis.aspx#.U7Q-No1dVGU)
 
-<strong id="energy">Energy</strong>
+<strong>Energy</strong><a id="energy"></a>
 
 * [Alternative Fuel Stations](https://developer.nrel.gov/doc/alt-fuel-stations-v1)
 * [Building Components Library](https://bcl.nrel.gov/developer)
@@ -264,7 +264,7 @@
 * [Utility Rates by Census Region](https://developer.nrel.gov/docs/electricity/census-rate-v3/)
 * [Wind Toolkit Data](https://developer.nrel.gov/docs/wind/wind-toolkit-extract/)
 
-<strong id="enviromental-protection-agency">Enviromental Protection Agency</strong>
+<strong>Enviromental Protection Agency</strong><a id="enviromental-protection-agency"></a>
 
 * [Energy Star 3rd-Party Certification](https://www.energystar.gov/index.cfm?c=third_party_certification.tpc_xml_forms)
 * [Energy Star Automated Benchmarking System API](https://www.energystar.gov/index.cfm?c=spp_res.pt_host_preview_doc)
@@ -292,7 +292,7 @@
 * [Ultraviolet Index API](https://www.epa.gov/developer/uv.html)
 * [Water Quality Exchange APIs](https://cdx.epa.gov/WQXWeb/Services.asmx)
 
-<strong id="federal-communications-commission">Federal Communications Commission</strong>
+<strong>Federal Communications Commission</strong><a id="federal-communications-commission"></a>
 
 * [Accessibility Clearinghouse API](https://apps.fcc.gov/accessibilityclearinghouse/developers.html)
 * [Broadband Map APIs](https://broadbandmap.gov/developer)
@@ -308,56 +308,56 @@
 * [Section 43.61 API](https://www.fcc.gov/developers/section-4361-api)
 * [Spectrum Dashboard](https://www.fcc.gov/developers/spectrum-dashboard-api)
 
-<strong id="federal-election-commission">Federal Election Commission</strong>
+<strong>Federal Election Commission</strong><a id="federal-election-commission"></a>
 
 * [OpenFEC API](https://api.open.fec.gov/developers/)
 
-<strong id="federal-financial-institutions-examination-council">Federal Financial Institutions Examination Council</strong>
+<strong>Federal Financial Institutions Examination Council</strong><a id="federal-financial-institutions-examination-council"></a>
 
 * [Appraisal Subcommittee National Registry API](https://www.asc.gov/wsvc/ASCQuerySvc.asmx)
 * [Central Data Repository API](https://cdr.ffiec.gov/public/PWS/Default.aspx)
 
-<strong id="federal-geographic-data-committee">Federal Geographic Data Committee</strong>
+<strong>Federal Geographic Data Committee</strong><a id="federal-geographic-data-committee"></a>
 
 * [Service Status Checker](https://registry.fgdc.gov/statuschecker/developers.php)
 
-<strong id="federal-motor-carrier-safety-administration">Federal Motor Carrier Safety Administration</strong>
+<strong>Federal Motor Carrier Safety Administration</strong><a id="federal-motor-carrier-safety-administration"></a>
 
 * [SaferBus](https://mobile.fmcsa.dot.gov/developer/apidoc.page?cid=48)
 
-<strong id="federal-railroad-administration">Federal Railroad Administration</strong>
+<strong>Federal Railroad Administration</strong><a id="federal-railroad-administration"></a>
 
 * [Federal Railroad Administration Public API](https://safetydata.fra.dot.gov/MasterWebService/PublicApi/)
 * [Highway-Rail Grade Crossing Accident/Incident Report (Form 57) API](https://safetydata.fra.dot.gov/MASTERWEBSERVICE/DatadownloadService.asmx?op=GetAccident57DataByRailroad)
 * [Rail Equipment Accident/Incident Report (Form 54) API](https://safetydata.fra.dot.gov/MASTERWEBSERVICE/DatadownloadService.asmx?op=GetAccident54DataByRailroad)
 
-<strong id="federal-reserve">Federal Reserve</strong>
+<strong>Federal Reserve</strong><a id="federal-reserve"></a>
 
 * [Federal Reserve Bank of St. Louis - FRED](https://research.stlouisfed.org/fred2)
 
-<strong id="federal-trade-commission">Federal Trade Commission</strong>
+<strong>Federal Trade Commission</strong><a id="federal-trade-commission"></a>
 
 * [HSR Early Termination Notices API](https://www.ftc.gov/developer/api/v0/endpoints/hsr-early-termination-notices)
 
-<strong id="food-and-drug-administration">Food and Drug Administration</strong>
+<strong>Food and Drug Administration</strong><a id="food-and-drug-administration"></a>
 
 * [Adverse Events API](https://open.fda.gov/drug/event/)
 * [Drug Labels API](https://open.fda.gov/drug/label/)
 * [Enforcement Reports API](https://open.fda.gov/device/enforcement/)
 
-<strong id="food-and-nutrition-service">Food and Nutrition Service</strong>
+<strong>Food and Nutrition Service</strong><a id="food-and-nutrition-service"></a>
 
 * [Summer Meal Site Finder API](https://www.fns.usda.gov/sfsp/developer-tools)
 
-<strong id="foreignassistancegov">ForeignAssistance.gov</strong>
+<strong>ForeignAssistance.gov</strong><a id="foreignassistancegov"></a>
 
 * [Foreign Assistance API](https://www.foreignassistance.gov/web/Developer.aspx)
 
-<strong id="forest-service">Forest Service</strong>
+<strong>Forest Service</strong><a id="forest-service"></a>
 
 * [Recreation Information Database](https://usda.github.io/RIDB/)
 
-<strong id="general-services-administration">General Services Administration</strong>
+<strong>General Services Administration</strong><a id="general-services-administration"></a>
 
 * [Analytics.USA.gov API](https://analytics.usa.gov/developer)
 * [Auctions](https://gsa.github.io/auctions_api)
@@ -386,16 +386,16 @@
 * [USAJOBS API](https://search.digitalgov.gov/developer/jobs.html)
 * [USASearch](https://search.digitalgov.gov/manual/api.html)
 
-<strong id="globalchangegov">Globalchange.gov</strong>
+<strong>Globalchange.gov</strong><a id="globalchangegov"></a>
 
 * [Global Change Information System API](https://data.globalchange.gov/api_reference)
 
-<strong id="government-printing-office">Government Printing Office</strong>
+<strong>Government Printing Office</strong><a id="government-printing-office"></a>
 
 * [Federal Digital System API](https://api.fdsys.gov/)
 * [GovInfo Link Service API](https://www.govinfo.gov/link-docs/)
 
-<strong id="health-resources-and-services-administration">Health Resources and Services Administration</strong>
+<strong>Health Resources and Services Administration</strong><a id="health-resources-and-services-administration"></a>
 
 * [Data Warehouse Online Map Service](https://datawarehouse.hrsa.gov/HGDWFeatureService.aspx)
 * [Health Centers Area API](https://datawarehouse.hrsa.gov/HDWDataServiceExternal/HdwDataWebServiceExternal.asmx?op=FindHealthCentersByArea)
@@ -404,7 +404,7 @@
 * [Infant Mortality API](https://datawarehouse.hrsa.gov/HDWDataServiceExternal/HdwDataWebServiceExternal.asmx?op=FindInfantMortalityByFIPSCode)
 * [Ryan White HIV/AIDS Medical Care Providers API](https://datawarehouse.hrsa.gov/HDWDataServiceExternal/HdwDataWebServiceExternal.asmx?op=FindHIVAIDSCareProvidersAroundALocation)
 
-<strong id="homeland-security">Homeland Security</strong>
+<strong>Homeland Security</strong><a id="homeland-security"></a>
 
 * [Disaster Declarations Summaries](https://www.fema.gov/data-feeds/openfema-dataset-disaster-declarations-summaries-v1)
 * [E-Verify Web Services](https://www.uscis.gov/sites/default/files/USCIS/Verification/E-Verify/E-Verify_Native_Documents/E-Verify%20Manuals%20and%20Guides/Supplemental_Guide_for_Web_Services_Users.pdf)
@@ -418,11 +418,11 @@
 * [Public Assistance Funded Projects - Summary](https://www.fema.gov/developers-page/openfema-dataset-public-assistance-funded-projects-summaries-v1)
 * [TSA MyTSA API](https://www.dhs.gov/mytsa-api-documentation)
 
-<strong id="integrated-taxonomic-information-system">Integrated Taxonomic Information System</strong>
+<strong>Integrated Taxonomic Information System</strong><a id="integrated-taxonomic-information-system"></a>
 
 * [ITIS Web Services](https://www.itis.gov/ws_description.html)
 
-<strong id="interior">Interior</strong>
+<strong>Interior</strong><a id="interior"></a>
 
 * [ArcGIS Server REST API](https://mapservices.nps.gov/arcgis/sdk/rest/index.html?query.html)
 * [Critical Habitat Portal](https://criticalhabitat.fws.gov/)
@@ -450,18 +450,18 @@
 * [Water Quality Portal Web Services](https://www.waterqualitydata.us/webservices_documentation.jsp)
 * [Water Services - Site Service](https://waterservices.usgs.gov/rest/Site-Test-Tool.html)
 
-<strong id="international-trade-administration">International Trade Administration</strong>
+<strong>International Trade Administration</strong><a id="international-trade-administration"></a>
 
 * [ITA Offices and Centers API](https://developer.trade.gov/ita-office-locations.html)
 * [Market Research Library API](https://developer.trade.gov/market-research-library.html)
 * [Trade Events API](https://developer.trade.gov/trade-events.html)
 * [Trade News and Articles API](https://developer.trade.gov/trade-news-articles.html)
 
-<strong id="international-trade-commission">International Trade Commission</strong>
+<strong>International Trade Commission</strong><a id="international-trade-commission"></a>
 
 * [ITC Documents](https://edis.usitc.gov/edis3-external/app)
 
-<strong id="justice">Justice</strong>
+<strong>Justice</strong><a id="justice"></a>
 
 * [API for Firearms Types With A Recovery](https://atf.socrata.com/developers/docs/firearms-types-with-a-recovery)
 * [API for Top 15 Source States with a Recovery](https://atf.socrata.com/developers/docs/top-15-source-states-with-a-recovery)
@@ -476,11 +476,11 @@
 * [Pistols - Firearms Manufacturing Report](https://atf.socrata.com/developers/docs/pistols-firearms-manufacturing-report)
 * [Time To Crime Rates For Firearms With A Recovery](https://atf.socrata.com/developers/docs/time-to-crime-rates-for-firearms-with-a-recovery)
 
-<strong id="millenium-challenge-corporation">Millenium Challenge Corporation</strong>
+<strong>Millenium Challenge Corporation</strong><a id="millenium-challenge-corporation"></a>
 
 * [Open Data Catalog API](https://data.mcc.gov/metadata/data-api)
 
-<strong id="national-aeronautics-and-space-administration">National Aeronautics and Space Administration</strong>
+<strong>National Aeronautics and Space Administration</strong><a id="national-aeronautics-and-space-administration"></a>
 
 * [Astronomy Picture of the Day API](https://api.nasa.gov/api.html#apod)
 * [Coordinated Data Analysis System (CDAS) Web services](https://cdaweb.gsfc.nasa.gov/WebServices/)
@@ -503,21 +503,21 @@
 * [TechPort API](https://api.nasa.gov/api.html#techport)
 * [Vesta/Moon/Mars Trek API](https://api.nasa.gov/api.html#trek)
 
-<strong id="national-agricultural-library">National Agricultural Library</strong>
+<strong>National Agricultural Library</strong><a id="national-agricultural-library"></a>
 
 * [Data Catalog (DKAN) API](https://data.nal.usda.gov/node/5183/api)
 * [PubAg API](https://pubag.nal.usda.gov/apidocs/)
 
-<strong id="national-agricultural-statistics-service">National Agricultural Statistics Service</strong>
+<strong>National Agricultural Statistics Service</strong><a id="national-agricultural-statistics-service"></a>
 
 * [Cropland Data Layer](https://www.nass.usda.gov/research/Cropland/sarsfaqs2.html#_Cropscape1.2)
 * [Quick Stats API](https://quickstats.nass.usda.gov/api)
 
-<strong id="national-archives-and-records-administration">National Archives and Records Administration</strong>
+<strong>National Archives and Records Administration</strong><a id="national-archives-and-records-administration"></a>
 
 * [Federal Register API](https://www.federalregister.gov/blog/learn/developers)
 
-<strong id="national-cancer-insitute">National Cancer Insitute</strong>
+<strong>National Cancer Insitute</strong><a id="national-cancer-insitute"></a>
 
 * [Biological DataBase Network Web Services](https://biodbnet.abcc.ncifcrf.gov/webServices/)
 * [Cancer Data Standards Registry and Repository APIs](https://wiki.nci.nih.gov/display/caDSR/caDSR+APIs)
@@ -525,7 +525,7 @@
 * [Clinical Trials API](https://clinicaltrialsapi.cancer.gov/)
 * [Object Cart API](https://wiki.nci.nih.gov/display/caDSR/Object+Cart+API)
 
-<strong id="national-highway-traffic-safety-administration">National Highway Traffic Safety Administration</strong>
+<strong>National Highway Traffic Safety Administration</strong><a id="national-highway-traffic-safety-administration"></a>
 
 * [Child Safety Seat Inspection Station Locator API](https://www.nhtsa.gov/webapi/Default.aspx?CSSIStations/API/80)
 * [Civil Penalty Payments API](https://www.nhtsa.gov/webapi/Default.aspx?CivilPenalties/API/251)
@@ -534,24 +534,24 @@
 * [Office of Defects Investigation Recalls](https://www.nhtsa.gov/webapi/Default.aspx?Recalls/API/83)
 * [Product Information Catalog Vehicle Listing (VIN) API](https://vpic.nhtsa.dot.gov/api/)
 
-<strong id="national-information-exchange-model">National Information Exchange Model</strong>
+<strong>National Information Exchange Model</strong><a id="national-information-exchange-model"></a>
 
 * [NIEM Web Services API](https://reference.niem.gov/niem/specification/web-services-api/1.0/web-services-api-1.0.pdf)
 
-<strong id="national-insitutes-of-health">National Insitutes of Health</strong>
+<strong>National Insitutes of Health</strong><a id="national-insitutes-of-health"></a>
 
 * [BioAssay Research Database](https://github.com/ncats/bard/wiki)
 * [NIH Enterprise Web Services](https://federation.nih.gov/webServices.asp)
 
-<strong id="national-institute-of-standards-and-technology">National Institute of Standards and Technology</strong>
+<strong>National Institute of Standards and Technology</strong><a id="national-institute-of-standards-and-technology"></a>
 
 * [Randomness Beacon REST API](https://beacon.nist.gov/home)
 
-<strong id="national-institute-on-drug-abuse">National Institute on Drug Abuse</strong>
+<strong>National Institute on Drug Abuse</strong><a id="national-institute-on-drug-abuse"></a>
 
 * [Drug Use Screening Tool API](https://www.drugabuse.gov/developers/nmassist)
 
-<strong id="national-library-of-medicine">National Library of Medicine</strong>
+<strong>National Library of Medicine</strong><a id="national-library-of-medicine"></a>
 
 * [Basic Local Alignment Search Tool API](https://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE_TYPE=BlastDocs&DOC_TYPE=DeveloperInfo)
 * [ClinicalTrials.gov API](https://clinicaltrials.gov/ct2/info/linking)
@@ -575,11 +575,11 @@
 * [Value Set Authority Center (VSAC) API](https://vsac.nlm.nih.gov/)
 * [Voyager API](https://www.nlm.nih.gov/services/lpz3950.html)
 
-<strong id="national-missing-and-unidentified-persons-system">National Missing and Unidentified Persons System</strong>
+<strong>National Missing and Unidentified Persons System</strong><a id="national-missing-and-unidentified-persons-system"></a>
 
 * [NAMUS.gov API](https://www.namus.gov/api/VehicleMakes)
 
-<strong id="national-oceanic-and-atmospheric-administration">National Oceanic and Atmospheric Administration</strong>
+<strong>National Oceanic and Atmospheric Administration</strong><a id="national-oceanic-and-atmospheric-administration"></a>
 
 * [CO-OPS Open Geospatial Consortium Sensor Observation Service](https://opendap.co-ops.nos.noaa.gov/ioos-dif-sos/)
 * [Center for Operational Oceanographic Products and Services](https://opendap.co-ops.nos.noaa.gov/axis/)
@@ -595,28 +595,28 @@
 * [Ocean Service's nowCOAST's Map Services](https://nowcoast.noaa.gov/help/mapservices.shtml?name=mapservices)
 * [Severe Weather Data Inventory Web Service](https://www.ncdc.noaa.gov/swdiws/)
 
-<strong id="national-resources-conservation-service">National Resources Conservation Service</strong>
+<strong>National Resources Conservation Service</strong><a id="national-resources-conservation-service"></a>
 
 * [National Water and Climate Center AWDB database](https://www.wcc.nrcs.usda.gov/web_service/AWDB_Web_Service_Tutorial.htm)
 * [Soil Data Mart](https://sdmdataaccess.nrcs.usda.gov/)
 
-<strong id="national-telecommunications-and-information-administration">National Telecommunications and Information Administration</strong>
+<strong>National Telecommunications and Information Administration</strong><a id="national-telecommunications-and-information-administration"></a>
 
 * [Broadband Technology Opportunities Program API](https://www2.ntia.doc.gov/BTOPmap/api)
 
-<strong id="nuclear-regulatory-commission">Nuclear Regulatory Commission</strong>
+<strong>Nuclear Regulatory Commission</strong><a id="nuclear-regulatory-commission"></a>
 
 * [ADAMS API](https://www.nrc.gov/developer.html)
 
-<strong id="oak-ridge-national-laboratory">Oak Ridge National Laboratory</strong>
+<strong>Oak Ridge National Laboratory</strong><a id="oak-ridge-national-laboratory"></a>
 
 * [FuelEconomy.gov Web Services](https://www.fueleconomy.gov/feg/ws/index.shtml)
 
-<strong id="office-of-director-of-national-intelligence">Office of Director of National Intelligence</strong>
+<strong>Office of Director of National Intelligence</strong><a id="office-of-director-of-national-intelligence"></a>
 
 * [ISE.gov Content API](https://ise.gov/developers)
 
-<strong id="office-of-management-and-budget">Office of Management and Budget</strong>
+<strong>Office of Management and Budget</strong><a id="office-of-management-and-budget"></a>
 
 * [Performance.gov - Agencies](https://www.performance.gov/api)
 * [Performance.gov - Agency Priority Goals](https://www.performance.gov/api)
@@ -626,14 +626,14 @@
 * [Performance.gov Permits Developers API](https://permits.performance.gov/developers-api)
 * [USASpending.gov API](https://api.usaspending.gov/)
 
-<strong id="office-of-personnel-management">Office of Personnel Management</strong>
+<strong>Office of Personnel Management</strong><a id="office-of-personnel-management"></a>
 
 * [Operating Status - Current Status API](https://www.opm.gov/developer/documentation/current-status-api/)
 * [Operating Status - Status History API](https://www.opm.gov/developer/documentation/status-history-api/)
 * [Operating Status - Status Types API](https://www.opm.gov/developer/documentation/status-types-api/)
 * [USAJOBS.gov API](https://data.usajobs.gov)
 
-<strong id="patent-and-trademark-office">Patent and Trademark Office</strong>
+<strong>Patent and Trademark Office</strong><a id="patent-and-trademark-office"></a>
 
 * [Bulk Data Storage System (BDSS) API ](https://developer.uspto.gov/api-catalog/bdss)
 * [Bulk search and download API](https://developer.uspto.gov/api-catalog/bulk-search-and-download)
@@ -648,7 +648,7 @@
 * [Trademark Status & Document Retrieval](https://tsdr.uspto.gov/)
 * [Unified Event API](https://developer.uspto.gov/api-catalog/unified-event-api)
 
-<strong id="small-business-administration">Small Business Administration</strong>
+<strong>Small Business Administration</strong><a id="small-business-administration"></a>
 
 * [Business Licenses and Permits API](https://www.sba.gov/about-sba-services/7615)
 * [Content Share API](https://www.sba.gov/content/content-share-user-documentation)
@@ -659,44 +659,44 @@
 * [Small Business Innovation Research - Solicitations](https://www.sbir.gov/node/735694)
 * [U.S. City and County Web Data API](https://www.sba.gov/about-sba-services/7617)
 
-<strong id="smithsonian-institute">Smithsonian Institute</strong>
+<strong>Smithsonian Institute</strong><a id="smithsonian-institute"></a>
 
 * [American Art API](https://smithsonian.github.io/api-docs/#/SAAM)
 * [Cooper Hewitt API](https://collection.cooperhewitt.org/api/)
 
-<strong id="social-security-administration">Social Security Administration</strong>
+<strong>Social Security Administration</strong><a id="social-security-administration"></a>
 
 * [Average Wait Time Until Hearing Held Report](https://www.ssa.gov/developer/api/averWait.htm)
 * [Consent Based Social Security Number Verification Service](https://www.ssa.gov/cbsv/webservice.html)
 * [Hearing Office Average Processing Time Ranking Report](https://www.ssa.gov/developer/api/hearingProcessing.htm)
 * [Hearing Office Workload Data](https://www.ssa.gov/developer/api/hearingWorkload.htm)
 
-<strong id="substance-abuse-and-mental-health-services-administration">Substance Abuse and Mental Health Services Administration</strong>
+<strong>Substance Abuse and Mental Health Services Administration</strong><a id="substance-abuse-and-mental-health-services-administration"></a>
 
 * [Content Repository APIs](https://store.samhsa.gov/developer)
 * [RecoveryMonth.gov Web Services](https://recoverymonth.gov/webservices/events.asmx)
 * [Store Developer APIs](https://store.samhsa.gov/developer)
 
-<strong id="treasury">Treasury</strong>
+<strong>Treasury</strong><a id="treasury"></a>
 
 * [Debt Information API](https://www.treasurydirect.gov/webapis/webapisdebt.htm)
 * [Treasury Security Information](https://www.treasurydirect.gov/webapis/webapisecurities.htm)
 
-<strong id="us-agency-for-international-development">US Agency for International Development</strong>
+<strong>US Agency for International Development</strong><a id="us-agency-for-international-development"></a>
 
 * [Development Experience Clearinghouse API](https://www.usaid.gov/developer/development-experience-clearinghouse-dec-api)
 * [GIS APIs](https://www.arcgis.com/home/group.html?owner=usaidgeocenter&title=USAID%20GeoCenter)
 
-<strong id="us-army-corps-of-engineers">US Army Corps of Engineers</strong>
+<strong>US Army Corps of Engineers</strong><a id="us-army-corps-of-engineers"></a>
 
 * [Coastal Inlets Research Program (CIRP) Wiki API](https://cirp.usace.army.mil/CIRPwiki/api.php?action=patrol&token=123abc&rcid=230672766)
 * [Hydrologic Engineering Center Data Storage System](https://www.hec.usace.army.mil/software/hec-dss/documents/Ch7-Scripting.pdf)
 
-<strong id="us-courts">US Courts</strong>
+<strong>US Courts</strong><a id="us-courts"></a>
 
 * [PACER API](https://www.pacer.gov/cmecf/developer/)
 
-<strong id="us-postal-service">US Postal Service</strong>
+<strong>US Postal Service</strong><a id="us-postal-service"></a>
 
 * [Address Information APIs](https://www.usps.com/business/web-tools-apis/address-information.htm)
 * [Package Pickup APIs](https://www.usps.com/business/web-tools-apis/package-pickup.htm)
@@ -706,7 +706,7 @@
 * [Tracking & Delivery Information APIs](https://www.usps.com/business/web-tools-apis/delivery-information.htm)
 * [eCommerce APIs](https://www.usps.com/business/webtools.htm)
 
-<strong id="white-house">White House</strong>
+<strong>White House</strong><a id="white-house"></a>
 
 * [Policy Snapshots](https://www.whitehouse.gov/developers/policy-snapshots-json-feed)
 * [We The People API](https://petitions.whitehouse.gov/developers)

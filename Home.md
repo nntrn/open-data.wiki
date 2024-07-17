@@ -1,58 +1,27 @@
 
-* https://datahub.austintexas.gov/api/views.json
-* https://patentsview.org/apis/api-endpoints/patents
-* https://developer.uspto.gov/data
+\<will organize later\>
+
+Read my answers on StackOverflow:  
+https://stackoverflow.com/search?q=user:7460613+socrata
 
 ---
 
-**CDC**
+* https://datahub.austintexas.gov/api/views.json
+* https://patentsview.org/apis/api-endpoints/patents
+* https://developer.uspto.gov/data
+* https://api.us.socrata.com/api/catalog/v1
+* https://www.opendatanetwork.com/entity/1600000US4805000/Austin_TX/demographics.population.count?year=2018
+<!--  -->
+  
+* https://dev.socrata.com/apis/discovery.json
+* https://data.sfgov.org/resource/tmnf-yvry.json?$$exclude_system_fields=false
+* https://data.seattle.gov/resource/egc4-d24i.json?$select=:*,%20*
+* ODN earnings: https://odn.data.socrata.com/resource/ednh-d5zx.json?$q=texas
+  
+  
+<!--  -->
+* /api/views/metadata/v1?limit=10&page=1
+* https://dev.socrata.com/docs/system-fields
 
-Weekly Counts of Death by Jurisdiction and Select Causes of Death  
-https://data.cdc.gov/id/u6jv-9ijr.json?$order=mmwryear%20desc
-
-Income-Related Disparities in Cigarette Smoking Among Adults  
-https://data.cdc.gov/id/48tb-imas.json?$limit=10000&$order=year%20DESC&state=Texas
-
-Lack of Social Connection  
-https://data.cdc.gov/id/mnaa-qctp.json
-
-teenage births  
-https://data.cdc.gov/id/y268-sna3.json?$order=year%20desc&state=Texas
-
-Leading Causes of Death: United States  
-https://data.cdc.gov/id/bi63-dtpu.json?state=Texas
-
-Provisional COVID-19 Deaths by Week, Sex, and Age  
-https://data.cdc.gov/id/vsak-wrfu.json?$order=week_ending_date%20desc
-
-**Texas**
-
-Salary with gender, race, and age range  
-https://data.cincinnati-oh.gov/resource/wmj4-ygbf.json
-
-Uniform Crime Reports  
-https://txucr.nibrs.com/ReportsIndex/List
-
-https://datahub.austintexas.gov/resource/crhh-mb3x.json
-
-Austin Programs  
-https://datahub.austintexas.gov/resource/k4db-swbf.json
-
-Traffic Cameras  
-https://datahub.austintexas.gov/resource/b4k4-adkb.json
-
-Real-Time Traffic Incident Reports  
-https://datahub.austintexas.gov/resource/dx9v-zd7x.json
-
-Revenue Open Budget  
-https://datahub.austintexas.gov/resource/5rhv-xasu.json
-
-General Fund Filter
-current budget fiscal year operating budget showing budget versus expenditures.  
-https://data.austintexas.gov/resource/e622-gceg.json
-
-Occupational Employment and Wage Statistics    
-https://data.ny.gov/resource/gkgz-nw24.json
-
-Officer Race and Average Shots Fired  
-https://datahub.austintexas.gov/resource/8mvp-v9jz.json?$group=officer_race_ethnicity&$select=officer_race_ethnicity,avg(shots_fired_by_officer),count(shots_fired_by_officer)
+download csv:  
+https://data.austintexas.gov/api/views/fdj4-gpfu/rows.csv

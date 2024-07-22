@@ -470,7 +470,7 @@
 * [Award Selector API](https://data.ojp.gov/developer/awards/index.html)
 * [Crime Data Explorer API](https://api.fbi.gov/docs/wanted/index.html)
 * [E-Commerce API](https://www.deaecom.gov/developer.html)
-* [FBI Most Wanted API](https://api.fbi.gov/docs/wanted/index.html)
+* [FBI Most Wanted API](https://api.fbi.gov/wanted/v1) | [Docs](https://api.fbi.gov/docs)
 * [Grant Funding Opportunities API](https://data.ojp.gov/services/ppi/includes/API/FundingAPI.htm)
 * [National Crime Victimization Survey API](https://www.bjs.gov/developer/ncvs/index.cfm)
 * [Pistols - Firearms Manufacturing Report](https://atf.socrata.com/developers/docs/pistols-firearms-manufacturing-report)

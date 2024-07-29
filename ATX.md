@@ -1,3 +1,7 @@
+Austin Crash Report Data - Crash Level Records  
+https://datahub.austintexas.gov/id/y2wy-tgr5.json?$order=crash_date%20desc
+* Fatal crashes: [&$where=death_cnt>0](https://datahub.austintexas.gov/id/y2wy-tgr5.json?$order=crash_date%20desc&$where=death_cnt%3E0)
+
 Austin Projects  
 https://data.austintexas.gov/resource/ngdb-nm9b.json
 
@@ -17,7 +21,7 @@ https://data.austintexas.gov/resource/n3c7-xtu8.json?$limit=5000&$order=occurred
 
 APD use of force incidents occurred in 2020 (shows sex, race, and ethnicity)  
 https://data.austintexas.gov/resource/hira-6bvc.json  
-https://data.austintexas.gov/resource/hira-6bvc.json?$limit=5000&$order=occurred_date%20DESC
+[&$order=occurred_date DESC](https://data.austintexas.gov/resource/hira-6bvc.json?$limit=5000&$order=occurred_date%20DESC)
 
 Average age at death in Travis County by ZIP Code, 2011-2015  
 https://data.austintexas.gov/resource/ci7a-cwah.json

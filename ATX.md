@@ -49,7 +49,7 @@ Arrests
 
 Inmate Population
 * Show inmates sentenced for life:  
-  https://data.texas.gov/id/fgzd-wjkz.json?&$where=sentence_years='Life'
+  [https://data.texas.gov/id/fgzd-wjkz.json?&$where=sentence_years='Life'](https://data.texas.gov/id/fgzd-wjkz.json?&$where=sentence_years='Life')
 * Show gender and race count for Travis county inmates:  
   https://data.texas.gov/id/fgzd-wjkz.json?&$select=gender,race,COUNT(sid_number)&$group=gender,race&$where=county='Travis'
 * County  

@@ -7,14 +7,12 @@ https://datahub.austintexas.gov/id/y2wy-tgr5.json?$order=crash_timestamp%20desc
 Austin traffic crashes  
 [https://datahub.austintexas.gov/id/dx9v-zd7x.json](https://datahub.austintexas.gov/id/dx9v-zd7x.json?$order=traffic_report_status_date_time%20DESC)
 
-
 - [By Year](https://datahub.austintexas.gov/id/y2wy-tgr5.json?$where=pedestrian_death_count%3E0&$select=date_extract_y(crash_timestamp)%20as%20year,sum(pedestrian_death_count)&$group=year)
   ```
   $select=date_extract_y(crash_timestamp) as year,sum(pedestrian_death_count)
   &$group=year
   &$where=pedestrian_death_count>0
   ```
-
 - [By year and month](<https://datahub.austintexas.gov/id/y2wy-tgr5.json?$where=pedestrian_death_count%3E0&$select=date_extract_y(crash_timestamp)||%27_%27%20||date_extract_m(crash_timestamp)%20as%20year_month,sum(pedestrian_death_count)&$group=year_month&$order=year_month%20DESC>):  
   ```
   $select=date*extract_y(crash_timestamp)||'*' ||date_extract_m(crash_timestamp) as year_month,sum(pedestrian_death_count)
@@ -22,6 +20,14 @@ Austin traffic crashes
   &$where=pedestrian_death_count>0
   &$order=year_month DESC
   ```
+
+Austin Crash Victim Profile  
+https://datahub.austintexas.gov/resource/xecs-rpy9.json?$order=crash_timestamp%20DESC
+  * `prsn_injry_sev_id`: with 1 indicating an incapacitating or suspected serious injury and 4 indicating a fatal injury
+  * [xecs-rpy9]:`id` -> [y2wy-tgr5]:`crash_pk`
+
+[xecs-rpy9]: https://datahub.austintexas.gov/resource/xecs-rpy9.json
+[y2wy-tgr5]: https://datahub.austintexas.gov/id/y2wy-tgr5.json
 
 Austin Projects  
 https://data.austintexas.gov/resource/ngdb-nm9b.json

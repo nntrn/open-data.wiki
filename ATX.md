@@ -1,6 +1,6 @@
 Austin Crash Report Data - Crash Level Records  
-https://datahub.austintexas.gov/id/y2wy-tgr5.json?$order=crash_date%20desc
-* Fatal crashes: [&$where=death_cnt>0](https://datahub.austintexas.gov/id/y2wy-tgr5.json?$order=crash_date%20desc&$where=death_cnt%3E0)
+https://datahub.austintexas.gov/id/y2wy-tgr5.json?$order=crash_timestamp%20desc
+* Fatal crashes: https://datahub.austintexas.gov/id/dx9v-zd7x.json?$order=traffic_report_status_date_time%20DESC
 
 Austin Projects  
 https://data.austintexas.gov/resource/ngdb-nm9b.json

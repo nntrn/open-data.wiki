@@ -28,14 +28,23 @@ https://data.cdc.gov/id/bi63-dtpu.json?state=Texas
 Provisional COVID-19 Deaths by Week, Sex, and Age  
 https://data.cdc.gov/id/vsak-wrfu.json?$order=week_ending_date%20desc
 
-**Texas**
+
+### Salary
 
 Salary with gender, race, and age range  
 https://data.cincinnati-oh.gov/resource/wmj4-ygbf.json
 
+Occupational Employment and Wage Statistics    
+https://data.ny.gov/resource/gkgz-nw24.json
+
+### Texas
+
 Uniform Crime Reports  
 https://txucr.nibrs.com/ReportsIndex/List
 
+Traffic Crashes: 
+Pedestrian deaths by year
+https://datahub.austintexas.gov/id/y2wy-tgr5.json?$where=pedestrian_death_count%3E0&$select=date_extract_y(crash_timestamp)%20as%20year,sum(pedestrian_death_count)&$group=year
 https://datahub.austintexas.gov/resource/crhh-mb3x.json
 
 Austin Programs  
@@ -53,9 +62,6 @@ https://datahub.austintexas.gov/resource/5rhv-xasu.json
 General Fund Filter
 current budget fiscal year operating budget showing budget versus expenditures.  
 https://data.austintexas.gov/resource/e622-gceg.json
-
-Occupational Employment and Wage Statistics    
-https://data.ny.gov/resource/gkgz-nw24.json
 
 Officer Race and Average Shots Fired  
 https://datahub.austintexas.gov/resource/8mvp-v9jz.json?$group=officer_race_ethnicity&$select=officer_race_ethnicity,avg(shots_fired_by_officer),count(shots_fired_by_officer)
